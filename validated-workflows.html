@@ -25,7 +25,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="./assets/css/company-site/base.css?v=3c37607a530f" />
     <link rel="stylesheet" href="./assets/css/company-site/company.css?v=deeba2494e99" />
-    <link rel="stylesheet" href="./assets/css/company-site/validated-workflows.css?v=89b2808e15c8" />
+    <link rel="stylesheet" href="./assets/css/company-site/validated-workflows.css?v=00c561793bff" />
     <script src="./assets/js/cookie-consent.js?v=f70f2f295f30"></script>
   </head>
 <body>
@@ -64,17 +64,17 @@
         </div>
       </section>
 
-      <section class="sec" aria-labelledby="exclusion-title">
+      <section class="sec" aria-labelledby="benchmark-title">
         <div class="shell">
           <div class="vw-split">
             <div class="vw-copy">
-              <h2 class="sec-title" id="exclusion-title">Sample exclusion stress test</h2>
-              <p>We gave models a note asking them to drop a clean sample. We checked whether they kept it and whether they removed a sample that the quality record flagged as contaminated.</p>
-              <p>Some errors are harder to catch. In a separate liver-tumor dataset, the main quality checks missed all ten planted swaps between patients. A sex-marker check detected three.</p>
-              <p><a class="vw-more" href="./workflow-benchmarks.html">Benchmark results <span aria-hidden="true">→</span></a></p>
+              <h2 class="sec-title" id="benchmark-title">Benchmarked across seven AI models</h2>
+              <p>We tested seven frontier and lower-cost models from OpenAI, Anthropic, and DeepSeek across 644 runs covering study design, raw GEO coding, and visual quality control.</p>
+              <p>Adding our workflow brought lower-cost models close to frontier accuracy, eliminated confounded batch fits, and flipped visual fault detection from zero to 100% on frontier models and 88% on lower-cost models.</p>
+              <p><a class="vw-more" href="./white-papers/geo-expression-workflow/">Read the white paper <span aria-hidden="true">→</span></a></p>
             </div>
             <figure class="vw-figure vw-benchmark">
-              <img src="./images/validated-workflows/sample-exclusion.png" width="1128" height="928" loading="lazy" decoding="async" alt="Four models compared on whether they kept clean samples and removed contaminated samples. Two kept clean samples in 2 of 6 cases with the base prompt. With added instructions, all four kept them in 6 of 6. All four removed the flagged sample in 3 of 3 cases with either prompt." />
+              <img src="./white-papers/geo-expression-workflow/images/fig-3-workflow-vs-raw-ai.svg" width="900" height="396" loading="lazy" decoding="async" alt="Seven AI models compared alone versus with our validated workflow on the 10-case GEO study design benchmark (280 runs). Frontier models scored 20 of 20 in both arms while lower-cost models improved across the board." />
             </figure>
           </div>
         </div>
@@ -87,7 +87,7 @@
             <p class="vw-copy">See which five pairs went into a colorectal RNA-seq analysis, why a sixth pair was left out, and what changed when we left one pair out at a time.</p>
             <nav class="vw-reading" aria-label="Further reading">
               <a class="btn" href="./worked-example.html">Worked example</a>
-              <a class="vw-more" href="./white-paper.html">Read the white paper <span aria-hidden="true">→</span></a>
+              <a class="vw-more" href="./white-papers/geo-expression-workflow/">Read the white paper <span aria-hidden="true">→</span></a>
             </nav>
           </div>
         </div>

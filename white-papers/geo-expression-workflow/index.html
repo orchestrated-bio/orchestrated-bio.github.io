@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' https://www.googletagmanager.com https://static.cloudflareinsights.com; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://region1.google-analytics.com https://cloudflareinsights.com" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="description" content="How validated agentic workflows and four-panel visual quality control make AI reliable, reproducible, and auditable for public GEO gene expression analysis across seven models." />
+    <meta name="theme-color" content="#f4f6f2" />
+    <title>How to Trust AI for Bioinformatics | Orchestrated Biosciences</title>
+    <link rel="canonical" href="https://orchestrated.bio/white-papers/geo-expression-workflow/" />
+    <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon.png" />
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Orchestrated Biosciences" />
+    <meta property="og:title" content="How to trust AI for bioinformatics | Orchestrated Biosciences" />
+    <meta property="og:description" content="Validated agentic workflows and visual quality control for public GEO gene expression analysis, benchmarked across seven AI models (644 runs)." />
+    <meta property="og:url" content="https://orchestrated.bio/white-papers/geo-expression-workflow/" />
+    <meta property="og:image" content="https://orchestrated.bio/images/og-image.png" />
+    <meta property="og:image:alt" content="Orchestrated.bio: the DNA-helix mark and wordmark, with the lines Biomarker discovery for patient selection and DrugAdopt, Custom analysis, Insight" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="citation_title" content="How to trust AI for bioinformatics: Validated agentic workflows for public GEO gene expression analysis" />
+    <meta name="citation_author" content="Nesta, Alex" />
+    <meta name="citation_author" content="Cruz, Noel" />
+    <meta name="citation_author" content="Narayan, Prakash" />
+    <meta name="citation_publication_date" content="2026/12/03" />
+    <meta name="citation_doi" content="10.5281/zenodo.24792796" />
+    <meta name="citation_pdf_url" content="https://orchestrated.bio/white-papers/geo-expression-workflow/How-to-Trust-AI-for-Bioinformatics.pdf" />
+    <link rel="stylesheet" href="../../assets/css/company-site/base.css?v=3c37607a530f" />
+    <link rel="stylesheet" href="../../assets/css/company-site/validated-workflows.css?v=00c561793bff" />
+    <script src="../../assets/js/cookie-consent.js?v=f70f2f295f30"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="masthead">
+      <div class="shell">
+        <a class="brand" href="../../" aria-label="Orchestrated Biosciences home">
+          <img class="brand-logo brand-logo-light" src="../../images/logo-icon.png" alt="" aria-hidden="true" />
+          <img class="brand-logo brand-logo-dark" src="../../images/logo-icon-white.svg" alt="" aria-hidden="true" />
+          <span class="brand-word">rchestrated<span>.bio</span></span>
+        </a>
+        <button class="site-nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="../../drugadopt.html">DrugAdopt</a>
+          <a href="../../validated-workflows.html" aria-current="true">Validated Workflows</a>
+          <a href="../../custom-analysis.html">Custom Analysis</a>
+          <a href="../../company.html">Company</a>
+          <a class="nav-cta" href="mailto:support@orchestrated.bio">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <article class="vw-article">
+        <a class="vw-back" href="../../validated-workflows.html"><span aria-hidden="true">←&nbsp;</span>Validated Workflows</a>
+        <h1>How to trust AI for bioinformatics</h1>
+        <p class="vw-byline">Alex Nesta, PhD, Noel Cruz, and Prakash Narayan, PhD · Orchestrated Biosciences · December 2026</p>
+
+        <div class="vw-actions">
+          <a class="btn" href="./How-to-Trust-AI-for-Bioinformatics.pdf">Download PDF</a>
+          <a class="vw-more" href="https://github.com/orchestrated-bio/geo-expression-workflow" target="_blank" rel="noreferrer">GitHub repository <span aria-hidden="true">↗</span></a>
+          <a class="vw-more" href="https://doi.org/10.5281/zenodo.24792796" target="_blank" rel="noreferrer">Zenodo DOI: 10.5281/zenodo.24792796 <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <blockquote class="vw-callout">
+          <p><strong>Summary:</strong> AI has become incredibly competent at performing bioinformatics tasks. Trusting the work AI has done remains a genuine challenge, particularly in a professional workflow. Here we demonstrate agentic skills that bring reliability, reproducibility, and quick auditing to public GEO gene expression data through flexible quality control and error catching. These advanced capabilities, typically reserved for frontier models, can be achieved by faster, budget-friendly models using a well-designed workflow. The workflow in this white paper is available on <a href="https://github.com/orchestrated-bio/geo-expression-workflow" target="_blank" rel="noreferrer">GitHub</a>, along with our benchmarks across seven AI models.</p>
+        </blockquote>
+
+        <p>Tell your favorite AI to analyze an RNA-seq dataset, and it will produce a beautiful volcano plot. Why, then, do we still need bioinformaticians? The answer goes back to a 1979 IBM training slide: "A computer can never be held accountable, therefore a computer must never make a management decision." That standard holds in pharmaceutical R&amp;D, where a single analysis can influence target selection or a clinical trial design. When patients and millions of dollars are on the line, "the AI ran the code" is not an answer. We need an approach that brings the speed and scalability advantages of AI while still allowing humans to authorize critical judgment decisions.</p>
+
+        <p>Our approach at Orchestrated Biosciences:</p>
+        <ul class="vw-checks">
+          <li>Workflows built on best practices and stress-tested against diverse datasets</li>
+          <li>Reliable identification of both real and synthetic data issues</li>
+          <li>Analyses that are reproducible and visually reviewed by a human</li>
+        </ul>
+
+        <h2 id="why-frontier-ai-models-still-need-a-workflow">Why frontier AI models still need a workflow</h2>
+        <p>Frontier models still need steering to run an analysis the way a scientist expects. Even if the final answer looks right, you cannot tell whether the model followed your team's standard pipeline. Public data are often messy. Mislabeled samples, low-quality sequencing runs, or swapped biopsies can be overlooked. When optimizing for scale, cheaper/faster models make critical mistakes that frontier models catch. We observed cases including mixing study arms and fitting confounded batches. By designing a structured workflow, we ensure models check for these kinds of issues and produce outputs optimized for human verification, not an incomprehensible source code document. We demonstrate that this tested structure also gives smaller models stronger capabilities, enabling fast and reliable scaling of agentic analyses.</p>
+
+        <h2 id="building-checks-into-the-workflow">Building checks into the workflow</h2>
+        <p>Analysis errors are not limited to code, because exploratory data analysis is an iterative process. AI enables flexible and adaptive checks, which are critical for interpreting publicly available data. Reading the published paper is often required to identify missing patient metadata, verify how biopsies were processed, and check for batch or sequencer differences that could dilute signal. Our workflow contains built-in checks like these. We will demonstrate how a workflow improves the analysis of paired RNA-seq data.</p>
+
+        <figure class="vw-figure vw-figure-wide">
+          <img src="./images/fig-1-workflow-overview.svg" width="900" height="398" decoding="async" alt="Raw AI compared against the DrugAdopt validated gene-expression workflow, showing sample checks, saved code, visual audit plots, and scientist review." />
+          <figcaption><strong>Figure 1.</strong> <em>Raw AI versus our validated gene-expression workflow. Without clear instructions, a frontier LLM may analyze data while neglecting proper sample pruning, which can lead to misinterpretation of the final results. Our workflow shows how systematically checking these edge cases produces more accurate outputs consistent with a reviewer's expectations.</em></figcaption>
+        </figure>
+
+        <h2 id="visual-checks-enable-efficient-review-and-confidence-in-the-analysis">Visual checks enable efficient review and confidence in the analysis</h2>
+        <p>We believe almost all code review should be left to the compiler. Ensuring an analysis was done properly can be optimized by visualizing data intelligently. Our review process focuses on four visualizations: sequencing quality, dimensionality reduction, differential expression, and general mechanistic review with pathway enrichment. Figure 2 shows these four views for 32 patients with HBV-related liver cancer comparing matched tumor and adjacent non-tumor biopsies (GSE138485).</p>
+
+        <figure class="vw-figure vw-figure-wide">
+          <img src="./images/fig-2-worked-example-readout.svg" width="900" height="680" loading="lazy" decoding="async" alt="Four-panel visual audit of GSE138485 (32 HBV liver cancer patients): library depth and detected genes, paired PCA flagging reversed patient zfh028, gene-level volcano plot, and top enriched Hallmark pathways." />
+          <figcaption><strong>Figure 2.</strong> <em>Visual audit of 32 patients with HBV-related hepatocellular carcinoma (GSE138485, matched tumor and adjacent non-tumor liver biopsies). (A) Sequencing quality: all 64 libraries fall between 15.2M and 27.6M reads with no shallow outliers. (B) Paired PCA: 31 pairs move left to right along PC1 while patient zfh028 runs backwards. (C) Differential expression: gene-level shifts agree across DESeq2, edgeR, and limma-voom, with HCC markers (GPC3, TOP2A) rising and liver endothelial and metabolic markers (CLEC4G, CYP1A2) falling even after dropping zfh028. (D) Pathway enrichment: cell-cycle pathways rise in tumors while xenobiotic metabolism and immune signaling sit higher in the HBV-infected adjacent liver.</em></figcaption>
+        </figure>
+
+        <h2 id="workflows-enable-fast-models-to-match-frontier-accuracy">Workflows enable fast models to match frontier accuracy</h2>
+        <p>We tested seven production models offered by OpenAI, Anthropic, and DeepSeek across three benchmarks (644 total runs).</p>
+
+        <figure class="vw-figure vw-figure-wide">
+          <img src="./images/fig-3-workflow-vs-raw-ai.svg" width="900" height="396" loading="lazy" decoding="async" alt="Dot plot comparing model accuracy alone versus with the validated workflow across three frontier models and four lower-cost models on the 10-case GEO study design benchmark (280 runs)." />
+          <figcaption><strong>Figure 3.</strong> <em>Model accuracy on the 10-case GEO study design benchmark, comparing each model running alone against the same model using our workflow. Frontier models solved all 20 runs either way, while lower-cost models improved across the board and closed the gap with frontier accuracy.</em></figcaption>
+        </figure>
+
+        <p>Adding our workflow brought lower-cost models close to frontier accuracy and eliminated confounded batch fits (Figure 3, Table 1). With our workflow, Claude Haiku caught a real cross-sex sample swap in a clinical study (GSE76203) that all seven models missed on their own.</p>
+
+        <div class="vw-table-block vw-table-wide">
+          <div class="vw-table">
+            <table class="vw-table-split">
+              <thead>
+                <tr>
+                  <th scope="col">Benchmark</th>
+                  <th scope="col">Frontier alone</th>
+                  <th scope="col">Frontier + workflow</th>
+                  <th scope="col">Lower-cost alone</th>
+                  <th scope="col">Lower-cost + workflow</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Study design</th>
+                  <td>100%</td>
+                  <td>100%</td>
+                  <td>88%</td>
+                  <td><strong>96%</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">Raw GEO coding</th>
+                  <td>No misinterpretations</td>
+                  <td>No misinterpretations</td>
+                  <td>2 misinterpretations</td>
+                  <td><strong>No misinterpretations</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">Visual QC</th>
+                  <td>No faults caught</td>
+                  <td><strong>100% caught</strong></td>
+                  <td>No faults caught</td>
+                  <td><strong>88% caught</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="vw-table-caption"><strong>Table 1.</strong> <em>Performance across three benchmarks for frontier and lower-cost models (644 total runs across seven models).</em></p>
+        </div>
+
+        <p>Visual quality control made the biggest difference. When given only differential expression tables, even frontier models approved swapped, shallow, and batch-split datasets without flagging a problem. Adding our four-panel visual review caught every fault on frontier models and 88% on lower-cost models. Automated count checks still have limits, since same-sex swaps between patients or mixed tissue samples leave no clear signature in the counts, so reviewing original sample records remains necessary. Full per-model scores and visual QC details are in the <a href="https://github.com/orchestrated-bio/geo-expression-workflow/blob/main/whitepaper/technical-supplement.md#multimodal-pc-space-visual-fault-benchmark-december-1-2026" target="_blank" rel="noreferrer">technical supplement</a>.</p>
+
+        <h2 id="outsource-the-boring-stuff-keep-the-human-judgment">Outsource the boring stuff, keep the human judgment</h2>
+        <p>Even with clean samples and repeatable code, biology still requires human judgment. Statistical packages often disagree on borderline hits in small cohorts, and messy public records routinely contain conflicting sample or tissue labels. Our workflow automates the tedious preparation and verification work, then hands those judgment calls to a scientist (Table 2).</p>
+
+        <div class="vw-table-block vw-table-wide">
+          <div class="vw-table">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Handled by the workflow</th>
+                  <th scope="col">Decided by the scientist</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Reading GEO records, papers, and supplements to assemble patient pairs</td>
+                  <td>Resolving conflicting sample or tissue labels in public records</td>
+                </tr>
+                <tr>
+                  <td>Scanning Methods for sample handling, time points, and batch notes</td>
+                  <td>Interpreting small or method-sensitive gene lists biologically</td>
+                </tr>
+                <tr>
+                  <td>Running reproducible code and generating the four-panel QC sheets</td>
+                  <td>Judging whether the study design answers the drug-program question</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="vw-table-caption"><strong>Table 2.</strong> <em>Division of labor between the validated workflow and the reviewing scientist.</em></p>
+        </div>
+
+        <h2 id="validated-workflows-are-the-foundation-of-drugadopt">Validated workflows are the foundation of DrugAdopt</h2>
+        <p>With a validated workflow in place, a translational or business development team can screen a dozen public biopsy studies for an external asset or new indication in an afternoon, keeping solid biological signals while filtering out confounded designs and swapped deposits. Inside <a href="../../drugadopt.html">DrugAdopt</a> we apply this same build-and-verify approach across clinical trials, human genetics, safety, pharmacology, and transcriptomics.</p>
+
+        <p class="vw-supporting"><strong>Supporting materials:</strong> <a href="https://github.com/orchestrated-bio/geo-expression-workflow/blob/main/whitepaper/technical-supplement.md" target="_blank" rel="noreferrer">Technical supplement</a> · <a href="https://github.com/orchestrated-bio/geo-expression-workflow/blob/main/whitepaper/benchmark-results/README.md" target="_blank" rel="noreferrer">Benchmark scores and audit</a> · <a href="https://github.com/orchestrated-bio/geo-expression-workflow/blob/main/worked-examples/README.md" target="_blank" rel="noreferrer">Worked examples</a> · <a href="https://github.com/orchestrated-bio/geo-expression-workflow/blob/main/workflow/README.md" target="_blank" rel="noreferrer">Downloadable workflow and code</a> · <a href="https://doi.org/10.5281/zenodo.24792796" target="_blank" rel="noreferrer">Zenodo archive</a></p>
+
+        <div class="vw-article-end">
+          <a class="btn" href="https://calendar.app.google/HNzF6R9HYb7xhypd7" target="_blank" rel="noreferrer">Book a call&nbsp;<span aria-hidden="true">↗</span></a>
+          <a class="link-quiet" href="mailto:support@orchestrated.bio">support@orchestrated.bio</a>
+        </div>
+      </article>
+    </main>
+
+    <footer class="foot">
+      <div class="shell">
+        <p>© 2026 Orchestrated Biosciences · Cromwell, CT</p>
+        <nav class="foot-links" aria-label="Footer">
+          <a href="../../insight.html">Insight</a>
+          <a href="../../privacy-policy.html">Privacy</a>
+          <a href="../../terms.html">Terms</a>
+        </nav>
+      </div>
+    </footer>
+    <script src="../../assets/js/company-site/mobile-nav.js?v=2b3f612cd84d"></script>
+  </body>
+</html>
