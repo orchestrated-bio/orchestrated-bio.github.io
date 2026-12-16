@@ -31,10 +31,10 @@ Legacy product, portfolio, team, case, concept and Scopeify URLs contain lightwe
 ## Local preview
 
 ```bash
-python3 -m http.server 8767
+python3 scripts/dev_server.py
 ```
 
-Open <http://localhost:8767/>.
+Open <http://localhost:8767/>. The page reloads itself when you save an HTML, CSS, JavaScript, image or data file. The server uses only the Python standard library, turns caching off, and adds one same-origin script to each page it serves; the published site is unchanged. `python3 -m http.server 8767` still works for a preview without reloading.
 
 ## Build the portable artifact
 
